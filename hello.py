@@ -1,0 +1,5 @@
+hr = int(input("enter hour:"))
+m =  int(input("enter minutes:"))
+sec = int(input("enterseconds:"))
+angle = (hr*30) + (m*0.5) + (sec/120)
+print(f"Angle of hour hand= {angle} degrees")
